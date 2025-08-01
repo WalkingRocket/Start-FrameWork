@@ -1,0 +1,35 @@
+section{
+    background-color: #1ABC9C;
+    color: white;
+}
+
+.star-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.star-separator::before,
+.star-separator::after {
+  content: "";
+  flex: 1;
+  height: 6px;
+  background-color: white;
+  font-weight: bolder;
+}
+
+.star-separator::before {
+  margin-right: .5rem;
+}
+
+.star-separator::after {
+  margin-left: .5rem;
+}
+
+.star-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto; 
+}

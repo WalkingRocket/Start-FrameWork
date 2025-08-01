@@ -1,0 +1,12 @@
+section{
+    background-color: #2C3E50;
+    color: white !important;
+}
+
+.copyRight {
+  background-color: #1A252F;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

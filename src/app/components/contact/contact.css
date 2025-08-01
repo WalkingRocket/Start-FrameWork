@@ -1,0 +1,50 @@
+.star-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.star-separator::before,
+.star-separator::after {
+  content: "";
+  flex: 1;
+  height: 6px;
+  background-color: black;
+  font-weight: bolder;
+}
+
+.star-separator::before {
+  margin-right: .5rem;
+}
+
+.star-separator::after {
+  margin-left: .5rem;
+}
+
+.star-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto; 
+}
+
+.btn{
+    background-color: #1ABC9C !important;
+}
+
+.floating-label {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  pointer-events: none;
+  transition: 0.3s;
+  color: #aaa;
+  font-size: 1rem;
+}
+
+.floating-label.active {
+  top: -50px;
+  font-size: 0.9rem;
+  color: green;
+}
